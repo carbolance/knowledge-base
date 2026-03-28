@@ -4,6 +4,12 @@
 - We're about bringing people together
 - We're about enjoying the journey
 
+## Brand in one paragraph
+
+Carbolance is a modern clothing brand built around wardrobe essentials made from responsible materials like organic cotton. Our pieces balance comfort, performance, and a close connection to nature through calm design, careful fabric choices, and modern tech. The name Carbolance blends “carbon” and “balance,” reflecting our belief that what we wear should feel good and live lightly on the planet.
+
+See [Carbolance – Brand Meaning](../../carbolance-brand-meaning.md) for the full brand meaning playbook.
+
 ## Our Story
 
 Life is about always improving in the pursuit of our dreams. We believe in a world where nature & people exist together in harmony.

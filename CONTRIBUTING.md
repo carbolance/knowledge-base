@@ -10,7 +10,3 @@
 
 - Use short, descriptive messages (e.g., `add long sleeve product copy`, `update voice-and-tone.md`).
 - Update `CHANGELOG.md` for meaningful changes.
-
-## Review
-
-- Optional: open a Pull Request for feedback before merging.

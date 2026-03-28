@@ -6,7 +6,7 @@ Examples:
 
 - Internal image reference (relative):
   
-  ![Primary Logo](../brand/logo--primary--w512.webp "Primary logo")
+  ![Primary Logo](../brand/logo--primary--w512.webp "Primary logo") — this does not exist!
 
 - External image reference (S3):
   

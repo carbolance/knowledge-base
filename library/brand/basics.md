@@ -7,7 +7,7 @@
 
 ## Growth
 
-- paid advertising (Google, Meta, TikTok)
+- paid advertising (Google 1st, Meta 2nd, TikTok 3rd)
 - grassroots organic social media marketing (Instagram, TikTok, Pinterest)
 - influencer and affiliate marketing
 - content marketing (blog, video, guides)

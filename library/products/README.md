@@ -6,7 +6,7 @@ Examples:
 
 - Link to a web-exported image:
   
-  ![Hero Front](../assets/exports/web/products/tee-midnight-black--hero-front--w1200.webp)
+  ![Hero Front](../assets/exports/web/products/tee-midnight-black--hero-front--w1200.webp) — this does not exist!
 
 - Link to another document:
   

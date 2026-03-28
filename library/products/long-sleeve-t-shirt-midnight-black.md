@@ -22,7 +22,8 @@ Sculpted around the arms & shoulders with a contoured fit through the body, this
 ## Materials & Care
 
 - 50% Recycled Polyester, 25% Organic Cotton, 25% Sustainable Modal
-- Machine wash cold, tumble dry low
+- Machine wash cold
+- Tumble dry low
 - Do not bleach
 
 ## Fit

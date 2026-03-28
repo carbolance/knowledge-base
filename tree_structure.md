@@ -73,9 +73,11 @@
 ├─ .gitattributes — repository attributes for Git
 ├─ .gitignore — files and folders excluded from Git
 ├─ AGENTS.md
-├─ APP_VISION.md — product vision and goals
+├─ carbolance-brand-meaning.md
 ├─ CHANGELOG.md — release notes and changes
+├─ CLAUDE.md
 ├─ CONTRIBUTING.md — contribution guidelines
 ├─ README.md — project overview and quick start
-└─ tree_structure.md — this ASCII tree (generated)
+├─ tree_structure.md — this ASCII tree (generated)
+└─ VISION.md
 ```

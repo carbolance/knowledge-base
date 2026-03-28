@@ -1,6 +1,6 @@
-# Future System Development (App Vision)
+# Future Development
 
-This `space` will evolve into a **content and context system** — an app that connects copy (e.g. brand) and assets as a full creative engine.
+This `space` will evolve into a **content and context system** that connects brand copy and assets into a full creative engine.
 
 Git-based version control will support the system by structuring copy as it relates to assets.
 
