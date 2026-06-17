@@ -2,13 +2,13 @@
 
 ## Nature and Technology
 
-### One (Nature) for All (People), All (People) for One (Nature)
+**One (Nature) for All (People), All (People) for One (Nature)**
 
-### We believe in combining the best nature has to offer with the best technology developed by people
+**We believe in combining the best nature has to offer with the best technology developed by people**
 
-### Enjoy vintage aesthetics with a nostalgic focus on nature
+**Enjoy vintage aesthetics with a nostalgic focus on nature**
 
-### Sometimes a change of perspective makes all the difference
+**Sometimes a change of perspective makes all the difference**
 
 - The most beautiful thing we can experience is the mysterious. (Albert Einstein)
 - there is a divine sense of spiritual power when connecting to nature (providence)
