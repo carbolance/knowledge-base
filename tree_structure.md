@@ -73,7 +73,7 @@
 ├─ .gitattributes — repository attributes for Git
 ├─ .gitignore — files and folders excluded from Git
 ├─ AGENTS.md
-├─ carbolance-brand-meaning.md
+├─ brand-meaning.md
 ├─ CHANGELOG.md — release notes and changes
 ├─ CLAUDE.md
 ├─ CONTRIBUTING.md — contribution guidelines

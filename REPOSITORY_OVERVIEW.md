@@ -142,7 +142,7 @@ The root of the repository contains several orientation files:
 - `CONTRIBUTING.md` explains simple content contribution expectations.
 - `CHANGELOG.md` records meaningful changes.
 - `tree_structure.md` provides a generated snapshot of the repo structure.
-- `carbolance-brand-meaning.md` contains a deeper brand meaning document.
+- `brand-meaning.md` contains a deeper brand meaning document.
 
 ## Agent-First Design
 

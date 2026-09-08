@@ -1,8 +1,4 @@
-# Carbolance – Brand Meaning
-
-*Last updated: 2025-12-07*
-
----
+# Brand Meaning
 
 ## 0. Introduction — How agents should use this document as a playbook reference
 
